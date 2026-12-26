@@ -1,0 +1,1 @@
+The bubble cue beats a timer because it triggers the exact moment a pancake is perfectly golden and ready to flip, removing guesswork and preventing burnt edges.

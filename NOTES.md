@@ -1,0 +1,1 @@
+The 10 minute rest allows the flour to fully hydrate and the gluten to relax, resulting in tender, fluffy pancakes with even cooking.

@@ -1,0 +1,1 @@
+The trick to keep pancakes from going rubbery is to not overmix the batter — stop mixing as soon as the flour is just incorporated, leaving small lumps, because overdeveloping the gluten creates a tough, rubbery texture.
